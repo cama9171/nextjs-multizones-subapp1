@@ -1,0 +1,34 @@
+/* Basic Reset */
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+.analytics-content h1 {
+  font-size: 2.25rem; /* text-4xl */
+  font-weight: 700;
+  color: #047857; /* text-green-700 */
+  margin-bottom: 1rem; /* mb-4 */
+  margin-top: 0;
+}
+
+.analytics-content p {
+  font-size: 1.125rem; /* text-lg */
+  color: #4b5563; /* text-gray-600 */
+}
+
+.metrics-card {
+  margin-top: 2rem; /* mt-8 */
+  padding: 1.5rem; /* p-6 */
+  background-color: #fff;
+  border-radius: 0.5rem; /* rounded-lg */
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  border: 1px solid #a7f3d0; /* border-green-200 */
+}
+
+.metrics-card h2 {
+  font-size: 1.5rem; /* text-2xl */
+  font-weight: 600; /* font-semibold */
+  margin-bottom: 0.75rem; /* mb-3 */
+  margin-top: 0;
+}

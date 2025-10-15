@@ -1,6 +1,4 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {
-  basePath: '/analytics',
-};
+const nextConfig = {};
 
 module.exports = nextConfig;
